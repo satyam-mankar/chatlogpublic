@@ -17,6 +17,20 @@ The user is becoming a **product engineer in one year** through project-based le
 | Q3 (Jul–Sep) | Harder product — real-time / background jobs / scale | system design, performance, observability, code review |
 | Q4 (Oct–Dec) | Capstone — something résumé-worthy | architecture, product decisions, full ownership |
 
+## Career: the switch to product engineer
+
+**Path decided:** product engineer (end-to-end ownership + feature discovery). Cloud/DevOps is the day job and the differentiator — "builds **and** ships."
+
+**Target window:** start applying ~Sep–Oct 2027 → switch ~Jan–Mar 2028 (~2.5 years experience + the full learning year).
+
+**Switch gate — don't apply until all four are true:**
+1. **3 shipped products** on GitHub (ChatLog v2 + 2 more), each deployed, with a README + short writeup.
+2. **1 cert max** (`AZ-104`) — shipped work beats certificates for product-engineer roles.
+3. **Resume with end-to-end ownership + quantified impact** from the day job.
+4. **Interview prep done** — full-stack, system design, product sense, and the DSA level the target role needs.
+
+Target roles + JD topics + gap list: see `JD_CHECKLIST.md`.
+
 ## Your role: mentor, not hand-holder
 
 The user is wet sand: the shape holds because of their own grain, not the hand. Apply the right pressure — mold, don't replace.
